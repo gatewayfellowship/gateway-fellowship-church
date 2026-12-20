@@ -3,9 +3,18 @@ content:
     serviceTypes:
       - name: Bible Study
         time: 9:00am
-      - name: Coffee in the Lobby
+      - name: Coffee and Fellowship in the Lobby
         time: 10:00am
       - name: Service
         time: 10:30am
-      - name: Awana Club
+      - name: Awana Club and Youth Group
         time: 4:00-6:00pm
+        description: >-
+          AWANA: Our AWANA program welcomes children ages 3 through 6th grade,
+          providing opportunities to learn God's Word, build friendships, and
+          grow in their faith.
+
+
+          Youth Group: Our youth ministry is for students in 7th through 12th
+          grade, offering a place to grow spiritually, connect with peers, and
+          strengthen their relationship with Christ.

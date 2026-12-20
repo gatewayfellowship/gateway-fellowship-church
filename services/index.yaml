@@ -1,7 +1,7 @@
 content:
   - dayOfWeek: Sundays
     serviceTypes:
-      - name: Bible Study
+      - name: Bible Study and Equip Courses
         time: 9:00am
       - name: Coffee and Fellowship in the Lobby
         time: 10:00am

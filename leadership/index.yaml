@@ -9,11 +9,11 @@ content:
   - name: Gregg Pfister
     position: Executive Director of Business & Operation
     photoSrc: /images/leadership/content/2/photoSrc.jpg
-  - name: Micki Repp
-    position: Director of Administration
-    photoSrc: /images/leadership/content/3/photoSrc.jpg
   - name: Chandler Nick
     position: Director of Family Ministries
+    photoSrc: /images/leadership/content/3/photoSrc.jpg
+  - name: Micki Repp
+    position: Director of Administration
     photoSrc: /images/leadership/content/4/photoSrc.jpg
   - name: Caden Holliday
     position: Production Coordinator

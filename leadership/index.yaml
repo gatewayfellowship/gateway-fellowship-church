@@ -15,11 +15,11 @@ content:
   - name: Chandler Nick
     position: Director of Family Ministries
     photoSrc: /images/leadership/content/4/photoSrc.jpg
-  - name: Karri Holliday
-    position: Director of Children's Ministry
-    photoSrc: /images/leadership/content/5/photoSrc.jpg
   - name: Caden Holliday
     position: Production Coordinator
+    photoSrc: /images/leadership/content/5/photoSrc.jpg
+  - name: Karri Holliday
+    position: Director of Children's Ministry
     photoSrc: /images/leadership/content/6/photoSrc.jpg
   - name: Florie Eudey
     position: Director of Women's Ministry

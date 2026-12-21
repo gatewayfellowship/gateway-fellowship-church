@@ -12,11 +12,11 @@ content:
   - name: Micki Repp
     position: Director of Administration
     photoSrc: /images/leadership/content/3/photoSrc.jpg
-  - name: Chandler Nick
-    position: Director of Family Ministries
-    photoSrc: /images/leadership/content/4/photoSrc.jpg
   - name: Karri Holliday
     position: Director of Children's Ministry
+    photoSrc: /images/leadership/content/4/photoSrc.jpg
+  - name: Chandler Nick
+    position: Director of Family Ministries
     photoSrc: /images/leadership/content/5/photoSrc.jpg
   - name: Brittani Heck
     position: Director of Preschool Ministry

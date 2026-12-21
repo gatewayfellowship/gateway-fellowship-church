@@ -3,11 +3,11 @@ content:
   - name: Cody Bishop
     position: Lead Pastor
     photoSrc: /images/leadership/content/0/photoSrc.jpg
-  - name: Gregg Pfister
-    position: Executive Director of Business & Operation
-    photoSrc: /images/leadership/content/1/photoSrc.jpg
   - name: Chandler Nick
     position: Director of Family Ministries
+    photoSrc: /images/leadership/content/1/photoSrc.jpg
+  - name: Gregg Pfister
+    position: Executive Director of Business & Operation
     photoSrc: /images/leadership/content/2/photoSrc.jpg
   - name: Micki Repp
     position: Director of Administration
